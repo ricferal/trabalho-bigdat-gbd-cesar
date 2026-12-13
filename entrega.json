@@ -1,0 +1,26 @@
+{
+  "disciplina": "gdbd",
+  "integrantes": [
+    { "matricula": "2025000430", "nome": "Ricardo Fernandes de Almeida" }
+  ],
+  "clube": "Leicester City FC",
+  "respostas": {
+    "jogos": 76,
+    "pontos": 67,
+    "saldo_gols": -56,
+    "pontos_casa": 15,
+    "pontos_fora": 52,
+    "maior_vitoria_saldo": 5,
+    "melhor_mes": "2024-12", 
+    "maior_sequencia_invicta": 4
+  },
+  "athena_query_ids": [
+    "bca4f4fd-cbb6-47ce-aa96-53e51e76610a",
+    "c73cf1af-7fac-4c35-97c7-bfdcd91c5b9c",
+    "327edc52-fd9a-4b38-ad60-356722ad0fd5",
+    "703cf62a-ad8e-4e66-8101-24b630833789"
+  ],
+
+  "bytes_csv": 19092,
+  "bytes_parquet_particionado": 112
+}
